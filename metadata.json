@@ -1,0 +1,6 @@
+{
+  "name": "Zombie City Manager",
+  "description": "Zany zombie city simulator: Balance brains, security, and undead happiness with cartoonish visuals and absurd resource mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
